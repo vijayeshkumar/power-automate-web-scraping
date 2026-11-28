@@ -1,4 +1,5 @@
 Project Overview
+
 Developed an automated data extraction workflow using Microsoft Power Automate and web scraping to retrieve official business email IDs from LinkedIn profile URLs for 100,000+ employee records.
 
 Business Problem
