@@ -1,0 +1,45 @@
+Power Automate Workflow Documentation
+
+1. Project Objective
+The objective of this project is to automate the
+extraction of official business email IDs from
+employee LinkedIn profile URLs.
+
+2. Input Data
+The workflow takes employee records from an
+Excel worksheet containing:
+- Employee ID
+- Employee Name
+- Company Name
+- LinkedIn Profile URL
+
+3. Automation Workflow
+Step 1: Read Input Data
+Read employee records from the Excel worksheet.
+
+Step 2: Process Profile URLs
+Process the LinkedIn profile URLs using
+the configured browser automation.
+
+Step 3: Extract Email Information
+Retrieve available official business email IDs
+from the relevant web results.
+
+Step 4: Handle Results
+Identify records where email information
+is available or not found.
+
+Step 5: Export Results
+Write the extracted information and status
+back to the Excel worksheet.
+
+4. Output
+The final output contains employee information,
+profile URLs, extracted email IDs and extraction status.
+
+5. Technologies Used
+- Microsoft Power Automate
+- Web Scraping
+- Browser Automation
+- Microsoft Excel
+- Data Extraction
